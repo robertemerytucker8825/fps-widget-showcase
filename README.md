@@ -75,6 +75,19 @@ Version 1.0.5.0 uses a three-second rolling window of frame data with one-second
 - **GPU temperature unavailable:** Confirm the option is selected; not every configuration provides a usable temperature sensor.
 - **Pointer input or border:** Game Bar controls pinning, click-through, and its own window frame.
 
+## Version history — current release 1.0.5.0
+
+| Version | Changes |
+| --- | --- |
+| **1.0.5.0** | Expanded frame sampling from 1.25 to 3 seconds for smoother readings. Retained one-second refresh and ten-second automatic hiding. |
+| 1.0.4.0 | Automatic hide after 10 seconds without valid frames; restores when valid frames return. Removed the manual hide option. |
+| 1.0.3.0 | Focused capture on the active game process, reduced background capture priority, improved recovery after stale or missing frame data, and corrected Store packaging dependencies. |
+| 1.0.2.0 | Reduced redundant redraws, updated the display once per second, and limited GPU temperature polling to when enabled. |
+| 1.0.1.0 | Store package version update; no other user-facing change verified. |
+| 1.0.0.0 | Initial release: live game FPS, customizable pinned widget, and optional frame time, 1% low FPS and GPU temperature. |
+
+[Read the complete changelog](CHANGELOG.md) for additional details on each build.
+
 ## Updates and support
 
 - [Release history and changelog](CHANGELOG.md)
